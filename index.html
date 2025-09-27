@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Idade Média</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="hero-header">
+      <h1 class="main-title">A Idade Média</h1>
+      <p class="subtitle">Descobrindo a vida na Idade Média</p>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Bem-vindo ao Período Medieval</h2>
+        <p>A Idade Média, do século V ao XV, foi marcada por transformações sociais, políticas e culturais. A sociedade feudal dividia-se entre nobreza, clero e camponeses. Os castelos protegiam as pessoas e simbolizavam o poder. O dia a dia incluía agricultura, artesanato e comércio, com alimentação básica de cereais, legumes, carne e peixe. Vestimentas indicavam a posição social, e a Igreja tinha grande influência. Guerras eram comuns, com armas como espadas, lanças e arcos, além de cercos com máquinas de guerra.</p>
+        <div class="badges">
+          <span class="badge">476 - 1453 d.C.</span>
+          <span class="badge">Feudalismo</span>
+          <span class="badge">Cavalaria</span>
+          <span class="badge">Cristianismo</span>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="CASTELO.jpg" alt="Castelo medieval">
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <section class="tabs">
+      <input type="radio" id="tab-sociedade" name="tabs" checked>
+      <label for="tab-sociedade" class="tab-label">Sociedade</label>
+
+      <input type="radio" id="tab-arquitetura" name="tabs">
+      <label for="tab-arquitetura" class="tab-label">Arquitetura</label>
+
+      <input type="radio" id="tab-vida" name="tabs">
+      <label for="tab-vida" class="tab-label">Vida Cotidiana</label>
+
+      <input type="radio" id="tab-guerra" name="tabs">
+      <label for="tab-guerra" class="tab-label">Guerra</label>
+
+      <input type="radio" id="tab-cultura" name="tabs">
+      <label for="tab-cultura" class="tab-label">Cultura & Arte</label>
+
+      <div class="contents">
+        <!-- Sociedade -->
+        <div id="sociedade" class="tab-content">
+          <div class="cards-grid">
+            <div class="card"><h3>Nobreza</h3><p>Reis, duques e senhores feudais que possuíam terras e poder.</p></div>
+            <div class="card"><h3>Clero</h3><p>Padres, monges e bispos — a Igreja possuía grande influência.</p></div>
+            <div class="card"><h3>Camponeses</h3><p>Trabalhadores da terra, base da economia feudal.</p></div>
+          </div>
+        </div>
+
+        <!-- Arquitetura -->
+        <div id="arquitetura" class="tab-content">
+          <h3>Castelos Medievais</h3>
+          <details>
+            <summary>Muralhas e Fortificações</summary>
+            <p>- Constituídas por muros de pedra grossos, muitas vezes com fossos (valas profundas cheias de água ou secas) para dificultar o acesso.</p>
+<p>- Contavam com torres de vigia para observar inimigos à distância.</p>
+<p>- Eram projetadas para resistir a cercos, catapultas e aríetes.</p>
+<p>- Tinham portões reforçados e, em alguns casos, pontes levadiças.</p>
+          </details>
+          <details>
+            <summary>Torre de Menagem</summary>
+            <p>- O núcleo do castelo, considerado o ponto mais seguro.</p>
+<p>- Também chamada de donjon ou keep.</p>
+<p>- Localizada geralmente no centro ou ponto mais alto do castelo.</p>
+<p>- Era a residência do senhor feudal e de sua família, contendo salas, câmaras e até capela.</p>
+<p>- Em caso de invasão, funcionava como último reduto de defesa.</p>
+          </details>
+          <details>
+            <summary>Pátio Central</summary>
+            <p>- Espaço aberto dentro das muralhas do castelo.</p>
+<p>- Era onde ficavam: Estábulos para cavalos, Oficinas de ferreiros e artesãos, Armazéns de alimentos, Casas dos servos e soldados.</p>
+<p>- Também era usado para treinamentos militares, reuniões e atividades do dia a dia.</p>
+<p>- Servia como o coração do castelo, conectando todas as estruturas internas.</p>
+          </details>
+        </div>
+
+        <!-- Vida Cotidiana -->
+        <div id="vida-cotidiana" class="tab-content">
+          <div class="cards-grid">
+            <div class="card"><h3>Alimentação</h3><p>- Cereais, legumes, milho, carne de caça e peixe (quando disponível).</p>
+<p>- Frutas, pão, mingaus e bebidas como vinho e cerveja.</p></div>
+            <div class="card"><h3>Vestimenta</h3><p>- Camponeses: roupas simples de linho ou lã.</p>
+<p>- Nobres: mantos e vestidos de tecidos caros, com cores e joias.</p></div>
+            <div class="card"><h3>Trabalho</h3><p>- Camponeses: agricultura e cuidados com animais.</p>
+<p>- Artesãos: produção de ferramentas, roupas e objetos.</p>
+<p>- Servos: trabalhavam nas terras do senhor feudal.</p>
+<p>- Nobres: administração e defesa das terras.</p></div>
+          </div>
+        </div>
+
+        <!-- Guerra -->
+        <div id="guerra" class="tab-content">
+          <div class="cards-grid">
+            <div class="card"><h3>Armas</h3><p>- Espadas: combates corpo a corpo.</p>
+<p>- Lanças: usadas por cavaleiros e na defesa de muralhas.</p>
+<p>- Arcos e bestas: ataques à distância, essenciais em batalhas e cercos.</p>
+<p>- Cada arma tinha função específica conforme a posição do guerreiro e a situação de combate.</p></div>
+            <div class="card"><h3>Cercos</h3><p>- Estratégias para conquistar castelos e fortalezas.</p>
+<p>- Cercos prolongados: bloquear suprimentos para forçar rendição.</p>
+<p>- Torres de assalto: estruturas móveis para alcançar muralhas.</p>
+<p>- Máquinas de guerra: catapultas, trabucos e aríetes para quebrar portas e muros.</p></div>
+          </div>
+        </div>
+
+        <!-- Cultura -->
+        <div id="cultura" class="tab-content">
+          <div class="cards-grid">
+            <div class="card"><h3>Arte Gótica</h3><p>Catedrais com vitrais coloridos e torres imponentes.</p></div>
+            <div class="card"><h3>Literatura</h3><p>Poemas épicos, romances de cavalaria e registros históricos.</p></div>
+            <div class="card"><h3>Música</h3><p>Cânticos religiosos e músicas folclóricas em festas e feiras.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline">
+      <h2>Linha do Tempo Medieval</h2>
+      <div class="timeline-grid">
+        <div class="timeline-card"><h3>476 d.C.</h3><h4>Queda do Império Romano</h4><p>Início tradicional da Idade Média.</p></div>
+        <div class="timeline-card"><h3>800 d.C.</h3><h4>Coroação de Carlos Magno</h4><p>Renascimento Carolíngio.</p></div>
+        <div class="timeline-card"><h3>1066 d.C.</h3><h4>Batalha de Hastings</h4><p>Conquista normanda da Inglaterra.</p></div>
+        <div class="timeline-card"><h3>1096 - 1270</h3><h4>Cruzadas</h4><p>Expedições militares em nome da fé cristã.</p></div>
+        <div class="timeline-card"><h3>1347</h3><h4>Peste Negra</h4><p>Epidemia que devastou a Europa.</p></div>
+        <div class="timeline-card"><h3>1453</h3><h4>Queda de Constantinopla</h4><p>Fim da Idade Média e início da Idade Moderna.</p></div>
+      </div>
+    </section>
+
+    <footer>
+  <p>A Idade Média foi uma era de castelos, cavaleiros e cultura fascinante.</p>
+  <p class="creditos">O site foi desenvolvido para complementar a maquete escolar</p>
+</footer>
+  </div>
+</body>
+</html>

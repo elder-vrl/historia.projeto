@@ -1,0 +1,236 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Paleta */
+:root {
+  --bg: #f5f1eb;
+  --text: #2c1810;
+  --accent: #6d3512;
+  --gold: #d4af37;
+  --card: #ffffff;
+}
+
+body {
+  font-family: "Merriweather", Georgia, serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 28px 0;
+}
+.main-title {
+  font-size: 2.6rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.subtitle {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #5d4037;
+  font-size: 1.05rem;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  margin: 40px 0;
+}
+.hero h2 {
+  font-size: 1.9rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.hero p { margin-bottom: 12px; }
+.hero img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.badge {
+  background: var(--gold);
+  padding: 6px 12px;
+  border-radius: 18px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #2c1810;
+}
+
+/* Tabs */
+.tabs { margin-top: 20px; }
+input[type=radio] { display: none; }
+.tab-label {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.tab-label:hover {
+  background: #f2e2d1;
+}
+input[type=radio]:checked + label {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.tab-content {
+  display: none;
+  margin-top: 18px;
+}
+#tab-sociedade:checked ~ .contents #sociedade,
+#tab-arquitetura:checked ~ .contents #arquitetura,
+#tab-vida:checked ~ .contents #vida-cotidiana,
+#tab-guerra:checked ~ .contents #guerra {
+  display: block;
+}
+
+/* Cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+.card h3 {
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+/* Accordion */
+details {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+}
+summary::after {
+  content: " ▼";
+  float: right;
+}
+details[open] summary::after {
+  content: " ▲";
+}
+details p {
+  margin-top: 8px;
+  color: #5d4037;
+}
+
+/* Timeline */
+.timeline h2 {
+  margin: 40px 0 20px;
+  font-size: 1.9rem;
+  color: var(--accent);
+}
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 20px;
+}
+.timeline-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  border-left: 6px solid var(--accent);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+.timeline-card h3 {
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+  text-align: center;
+  padding: 20px 0;
+  color: #4e342e;
+  font-size: 0.95rem;
+}
+.creditos {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+/* Responsivo */
+@media(max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero img { height: 200px; }
+}
+
+/* Header com fundo */
+.hero-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+.hero-header .main-title {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.hero-header .subtitle {
+  color: #f5f1eb;
+  font-size: 1rem;
+}
+
+
+footer {
+  background: var(--accent);
+  color: #f5f1eb;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+  font-size: 1.1rem;
+}
+
+footer .creditos {
+  font-size: 0.95rem;
+  opacity: 0.7;
+}
+
